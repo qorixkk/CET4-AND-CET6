@@ -10,7 +10,8 @@
 - `考研数学二/`：1987–2026 年数学二原卷与答案解析 PDF（共 16 份，含 `真题试卷/` 与 `答案解析/`）
   - 1987–2024：[TsekaLuk/Kaoyan-Math2-Papers](https://github.com/TsekaLuk/Kaoyan-Math2-Papers)
   - 2025–2026 高清原卷与解析：[3456038583-gif/kaoyan-math-site-hd](https://github.com/3456038583-gif/kaoyan-math-site-hd)
-- `考研政治/`：2021–2024 年考研政治解析 Markdown（共 4 份）
-  - 来源：[TsekaLuk/Kaoyan-Politics-Papers](https://github.com/TsekaLuk/Kaoyan-Politics-Papers)
+- `考研政治/`：2003–2026 年考研政治真题/答案/详解/解析 PDF 全集 + 2027 大纲与复习笔记（共 6 份 PDF）+ 2021–2024 解析 Markdown（共 4 份）
+  - PDF 来源：[CHNragdoll/anki-pipeline Releases](https://github.com/CHNragdoll/anki-pipeline/releases/tag/politics-exams)
+  - Markdown 来源：[TsekaLuk/Kaoyan-Politics-Papers](https://github.com/TsekaLuk/Kaoyan-Politics-Papers)
 
-> 说明：2027 年考研数学真题目前尚未发布，后续公布后可继续补充。仅供个人学习备考使用。
+> 仅供个人学习备考使用。
