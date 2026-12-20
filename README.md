@@ -4,11 +4,13 @@
 
 ## 目录结构
 
-- `考研数学一/`：1987–2024 年数学一真题解析 PDF + `2024年数学（一）真题及参考答案.pdf`（共 39 份）
-  - 来源：[TsekaLuk/Kaoyan-Math1-Papers](https://github.com/TsekaLuk/Kaoyan-Math1-Papers)
-- `考研数学二/`：1987–2024 年数学二原卷与答案解析 PDF（共 12 份，含 `真题试卷/` 与 `答案解析/`）
-  - 来源：[TsekaLuk/Kaoyan-Math2-Papers](https://github.com/TsekaLuk/Kaoyan-Math2-Papers)
+- `考研数学一/`：1987–2026 年数学一真题及答案解析 PDF（共 43 份）
+  - 1987–2024：[TsekaLuk/Kaoyan-Math1-Papers](https://github.com/TsekaLuk/Kaoyan-Math1-Papers)
+  - 2025–2026 高清原卷与解析：[3456038583-gif/kaoyan-math-site-hd](https://github.com/3456038583-gif/kaoyan-math-site-hd)
+- `考研数学二/`：1987–2026 年数学二原卷与答案解析 PDF（共 16 份，含 `真题试卷/` 与 `答案解析/`）
+  - 1987–2024：[TsekaLuk/Kaoyan-Math2-Papers](https://github.com/TsekaLuk/Kaoyan-Math2-Papers)
+  - 2025–2026 高清原卷与解析：[3456038583-gif/kaoyan-math-site-hd](https://github.com/3456038583-gif/kaoyan-math-site-hd)
 - `考研政治/`：2021–2024 年考研政治解析 Markdown（共 4 份）
   - 来源：[TsekaLuk/Kaoyan-Politics-Papers](https://github.com/TsekaLuk/Kaoyan-Politics-Papers)
 
-> 仅供个人学习备考使用。
+> 说明：2027 年考研数学真题目前尚未发布，后续公布后可继续补充。仅供个人学习备考使用。
