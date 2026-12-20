@@ -18,7 +18,3 @@
 - 考研英语真题来自 [Fantasia1999/kaoyanzhenti](https://github.com/Fantasia1999/kaoyanzhenti)。
 - 考研数学历年资料来自 [TsekaLuk 的数学一](https://github.com/TsekaLuk/Kaoyan-Math1-Papers)与[数学二](https://github.com/TsekaLuk/Kaoyan-Math2-Papers)题库，2025–2026 年高清试卷与解析来自 [3456038583-gif/kaoyan-math-site-hd](https://github.com/3456038583-gif/kaoyan-math-site-hd)。
 - 考研政治 PDF 来自 [CHNragdoll/anki-pipeline](https://github.com/CHNragdoll/anki-pipeline/releases/tag/politics-exams)，2021–2024 年 Markdown 解析来自 [TsekaLuk/Kaoyan-Politics-Papers](https://github.com/TsekaLuk/Kaoyan-Politics-Papers)。
-
-## 原分支说明
-
-合并前的三份说明保存在 [四六级](./原分支说明/main.md)、[考研英语](./原分支说明/英一与英二.md)和[考研数学与政治](./原分支说明/数一数二与政治.md)。
